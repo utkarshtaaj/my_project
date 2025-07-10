@@ -1,0 +1,7 @@
+.env
+node_modules
+.bug0
+playwright-report
+test-results
+storage
+reports
