@@ -137,9 +137,12 @@ Prefer stable and semantic accessibility based selectors when possible.
     ```jsx
     await page.getByLabel('Email');
     ```
-    
+  Only use CSS selectors when no better option is available and the element cannot be reliably selected otherwise, then communicate it with another teammate before or in PR.
+---
 
-Only use CSS selectors when no better option is available and the element cannot be reliably selected otherwise, then communicate it with another teammate before or in PR.
+## 7. Never use magic timeouts
+
+Timeouts like `await page.waitForTimeout()` are a big reason behind flaky tests. Do not use them unless there is a very good reason behind it. Try to use other hooks like `waitFor()` or `waitForResponse()` to smartly wait for elements to appear / disappear or API calls to complete. In general, avoid `page.waitForTimeout()`.
 
 # Your Task
 - Files to review: @$ARGUMENTS.
