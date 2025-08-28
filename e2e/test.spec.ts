@@ -1,4 +1,4 @@
-import { expect, test } from "@bug0/playwright";
+import { expect, test } from "@playwright/test";
 import { BUG0_AI_BASE_URL, BUG0_BASE_URL } from "../utils/const";
 
 test.describe.serial("Test Group Name", () => {
