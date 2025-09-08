@@ -1,6 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 
-if (process.env.development === "true") {
+if (process.env.ai === "true") {
   require("dotenv").config();
 }
 
