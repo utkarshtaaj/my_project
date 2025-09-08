@@ -1,4 +1,4 @@
-if (process.env.development === "true") {
+if (process.env.cloud === "true") {
   require("dotenv").config();
 }
 
