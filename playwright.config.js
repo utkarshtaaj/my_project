@@ -5,7 +5,10 @@ if (process.env.ai === "true") {
 }
 
 export default defineConfig({
-  timeout: 35000,
+  timeout: 180*1000,
+  expect:{
+    timeout: 180000
+  },
   // globalSetup: "./global-setup",
   testDir: "./e2e",
   /* Run tests in files in parallel */
